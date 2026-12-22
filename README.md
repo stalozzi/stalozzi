@@ -3,5 +3,5 @@
   <br>
   <img src= "https://file.garden/ab34Y4SjXgezM_wx/ronjasonmunchies"> </img> 
   <br>
-⠀⠀⠀ rian⠀⠀⠀⠀<a href="https://www.twitch.tv/stableronaldo">ron</a>⠀⠀factive⠀⠀⠀⠀⠀ ‿︵⠀⠀⠀⠀⠀vernalian⠀20-23  
+ rian⠀⠀⠀⠀<a href="https://www.twitch.tv/stableronaldo">ron</a>⠀⠀factive⠀⠀⠀⠀⠀ ‿︵⠀⠀⠀⠀⠀vernalian⠀20-23  
   <br> </sub>
